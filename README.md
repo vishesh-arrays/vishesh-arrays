@@ -67,11 +67,11 @@ A personal website built while learning front-end fundamentals, with a dark purp
 </td>
 <td width="50%" valign="top">
 
-### [DSA Practice](https://github.com/vishesh-arrays/HOW_i_PRACTISE_DSA)
+### [Python Learning](https://github.com/vishesh-arrays/HOW_i_LEARNT_PYTHON)
 
-A learning space for C++ problem solving, algorithms, data structures, and complexity analysis.
+A collection of Python learning notes and practice, covering core programming concepts and exploring libraries used in data science and machine learning.
 
-**Focus:** Arrays · Searching · Sorting · Problem solving
+**Focus:** Python fundamentals · OOP · NumPy · TensorFlow basics
 
 </td>
 </tr>
@@ -86,7 +86,7 @@ I'm building skills across a few connected areas. These repositories document th
 | **Python** · [Learning repo](https://github.com/vishesh-arrays/HOW_i_LEARNT_PYTHON) | Fundamentals, functions, OOP, files, exceptions, NumPy, introductory TensorFlow |
 | **C** · [Learning repo](https://github.com/vishesh-arrays/HOW_i_LEARNT_C) | Programming fundamentals, arrays, strings, pointers, structures, memory concepts |
 | **C++** · [Learning repo](https://github.com/vishesh-arrays/HOW_i_LEARNT_C-plus-) | Fundamentals, functions, OOP, arrays, strings, STL basics |
-| **DSA** · [Practice repo](https://github.com/vishesh-arrays/HOW_i_PRACTISE_DSA) | Arrays, searching, sorting, recursion, data structures, Big O and complexity |
+
 | **Git & GitHub** · [Learning repo](https://github.com/vishesh-arrays/MY_lesson_for_GIT) | Commits, branches, merging, remotes, Git workflow and project organization |
 
 ## Tech I'm working with
