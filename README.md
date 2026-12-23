@@ -111,6 +111,14 @@ I try to follow a repeatable engineering loop:
 
 I value understanding **why** an approach works, measuring results where possible, and keeping experiments honest about their limitations.
 
+## The journey
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/vishesh-arrays/vishesh-arrays/main/assets/learning-journey.svg" alt="Animated illustration of the journey from programming foundations through problem solving and AI/ML to real projects" />
+</div>
+
+A visual reminder of the path I'm working through: **foundations → problem solving → AI/ML → real projects**. The illustration is an original SVG in this repository.
+
 ## GitHub activity
 
 <div align="center">
