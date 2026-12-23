@@ -86,7 +86,6 @@ I'm building skills across a few connected areas. These repositories document th
 | **Python** · [Learning repo](https://github.com/vishesh-arrays/HOW_i_LEARNT_PYTHON) | Fundamentals, functions, OOP, files, exceptions, NumPy, introductory TensorFlow |
 | **C** · [Learning repo](https://github.com/vishesh-arrays/HOW_i_LEARNT_C) | Programming fundamentals, arrays, strings, pointers, structures, memory concepts |
 | **C++** · [Learning repo](https://github.com/vishesh-arrays/HOW_i_LEARNT_C-plus-) | Fundamentals, functions, OOP, arrays, strings, STL basics |
-
 | **Git & GitHub** · [Learning repo](https://github.com/vishesh-arrays/MY_lesson_for_GIT) | Commits, branches, merging, remotes, Git workflow and project organization |
 
 ## Tech I'm working with
@@ -119,17 +118,19 @@ I value understanding **why** an approach works, measuring results where possibl
 
 A visual reminder of the path I'm working through: **foundations → problem solving → AI/ML → real projects**. The illustration is an original SVG in this repository.
 
-## GitHub activity
+## Project spotlight
+
+Instead of a third-party activity graph, here's a closer look at the repositories I'm actively building. These cards link directly to the source repositories and don't depend on contribution-graph rendering.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vishesh-arrays&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=8b9cfb&icon_color=8b9cfb&text_color=cbd5e1" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=vishesh-arrays&hide_border=true&theme=transparent&ring=8b9cfb&fire=8b9cfb&currStreakLabel=8b9cfb&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub contribution streak" />
+<a href="https://github.com/vishesh-arrays/DocuMind-AI">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishesh-arrays&repo=DocuMind-AI&theme=transparent&hide_border=true&title_color=8b9cfb&icon_color=8b9cfb&text_color=cbd5e1" alt="DocuMind AI repository card" />
+</a>
+<a href="https://github.com/vishesh-arrays/SCRIBE-AI">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishesh-arrays&repo=SCRIBE-AI&theme=transparent&hide_border=true&title_color=8b9cfb&icon_color=8b9cfb&text_color=cbd5e1" alt="SCRIBE AI repository card" />
+</a>
 
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vishesh-arrays&bg_color=00000000&color=94a3b8&line=8b9cfb&point=c4b5fd&area=true&hide_border=true" alt="GitHub activity graph" />
 </div>
 
 ---
